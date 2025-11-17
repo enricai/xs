@@ -266,12 +266,16 @@ Manage the embedded `xs.nu` module.
 xs nu [--install] [--clean]
 ```
 
-| Option      | Description                              |
-| ----------- | ---------------------------------------- |
-| `--install` | Install `xs.nu` into your Nushell config |
-| `--clean`   | Remove previously installed files        |
+| Option                       | Description                                      |
+| ---------------------------- | ------------------------------------------------ |
+| `--install`                  | Install `xs.nu` into your Nushell config         |
+| `--clean`                    | Remove previously installed files                |
+| `--lib-path <path>`          | Explicit path for xs.nu library (requires `--install` and `--autoload-path`) |
+| `--autoload-path <path>`     | Explicit path for autoload stub (requires `--install` and `--lib-path`) |
 
 Without options the command prints the module contents so it can be redirected or piped.
+
+When using custom installation paths, both `--lib-path` and `--autoload-path` must be provided together.
 
 Example:
 

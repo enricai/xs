@@ -159,6 +159,14 @@ This copies `xs.nu` into your Nushell scripts directory and creates an
 autoload stub so the commands are available in every session. You can also run
 `xs nu` without options to print the module contents and install it manually.
 
+For custom installation paths, you can specify both locations explicitly:
+
+```sh
+xs nu --install --lib-path <path> --autoload-path <path>
+```
+
+Both `--lib-path` and `--autoload-path` must be provided together when using custom paths.
+
 After installation, import the module:
 
 ```nushell

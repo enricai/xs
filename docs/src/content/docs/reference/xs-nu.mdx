@@ -190,41 +190,39 @@ let note = .head note
 
 ### `.ctx`
 
-Get the current context ID.
+Get the current context. By default, returns the context name (or ID if the context has no name). Use the `--detail` flag to get a structured record with both id and name fields.
 
 ```nushell
+# Get current context name or ID
 .ctx
+
+# Get detailed context information
+.ctx --detail
+# => { id: "03d4qbrxizqgav09m7hicksb0", name: "my-project" }
 ```
 
-### `.ctx-select`
+**Parameters:**
+- `--detail` (`-d`) - Return a record with both `id` and `name` fields instead of just the name/id string
 
-Interactively select a context from available contexts.
+### `.ctx select`
+
+Interactively select a context from available contexts using a picker interface.
 
 ```nushell
-.ctx-select
+.ctx select
 ```
 
-### `.ctx-list`
+Returns the selected context ID.
+
+### `.ctx list`
 
 List all available contexts.
 
 ```nushell
-.ctx-list
+.ctx list
 ```
 
 ## Utilities
-
-### `.cas-post`
-
-Store content in Content-Addressable Storage. Wraps [`xs cas-post`](../cli/#cas-post).
-
-```nushell
-.cas-post
-```
-
-```nushell
-"note content" | .cas-post  # Returns content hash
-```
 
 ### `.import`
 

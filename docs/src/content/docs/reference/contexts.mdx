@@ -63,6 +63,17 @@ Switch between contexts using either their names or IDs:
 
 You can also switch interactively by running `.ctx switch` without arguments.
 
+## Interactive Context Selection
+
+For a dedicated interactive context picker, use `.ctx select`:
+
+```nushell withOutput
+> .ctx select
+# Opens interactive picker showing all available contexts
+```
+
+This provides a focused interface for selecting contexts and returns the selected context ID.
+
 ## Renaming Contexts
 
 You can rename contexts using the context ID:

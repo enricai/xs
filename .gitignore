@@ -6,3 +6,8 @@ solid-ui
 alt
 admin
 result
+
+# Development artifacts
+.prompt-file.txt
+finalization_prompt_*.md
+.mcp.json
